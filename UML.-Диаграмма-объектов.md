@@ -21,6 +21,11 @@ _**Объект**_ - экземпляр класса.
 ### Задача № 6
 Дополнить модель данными для использования диаграммы объектов (ограничить число экземпляров).
 
+![](https://raw.githubusercontent.com/MariaSamsonova/OOP_Lab/master/Class-Object_Diagram.png)
+
+
+
+
 
 
 
