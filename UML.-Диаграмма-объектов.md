@@ -23,6 +23,142 @@ _**Объект**_ - экземпляр класса.
 
 ![](https://raw.githubusercontent.com/MariaSamsonova/OOP_Lab/master/Class-Object_Diagram.png)
 
+### JSON
+
+[JSON](https://github.com/MariaSamsonova/OOP_Lab/blob/master/Object.json)
+```json
+
+{
+  "title": "Список изделий",
+  "products": [
+    {
+      "id": 1,
+      "name": "Изделие1",
+      "author": 
+      {
+        "name": "Иванов Иван",
+        "personal code": "121212"
+      },
+      "structure": 
+      {
+        "part1": 
+        {
+          "name": "Деталь1",
+          "code": "134789"
+        },
+        "part2": 
+        {
+          "name": "Деталь2",
+          "code": "679125"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Изделие2",
+      "author": 
+      {
+        "name": "Петров Петр",
+        "personal code": "131313"
+      },
+      "structure": 
+      {
+        "part1": 
+        {
+          "name": "Деталь3",
+          "code": "124580"
+        },
+        "part2": 
+        {
+          "name": "Деталь4",
+          "code": "573121"
+        },
+        "part3": 
+        {
+          "name": "Деталь5",
+          "code": "127904"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Изделие3",
+      "author": 
+      {
+        "name": "Сидоров Михаил",
+        "personal code": "141414"
+      },
+      "structure": 
+      {
+        "part1": 
+        {
+          "name": "Деталь3",
+          "code": "124580"
+        },
+        "part2": 
+        {
+          "name": "Деталь6",
+          "code": "137903"
+        },
+        "part3": 
+        {
+          "name": "Деталь7",
+          "code": "689159"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Изделие4",
+      "author": 
+      {
+        "name": "Иванов Иван",
+        "personal code": "121212"
+      },
+      "structure": 
+      {
+        "part1": 
+        {
+          "name": "Деталь8",
+          "code": "735012"
+        },
+        "part2": 
+        {
+          "name": "Деталь9",
+          "code": "780602"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Изделие5",
+      "author": 
+      {
+        "name": "Белов Андрей",
+        "personal code": "151515"
+      },
+      "structure": 
+      {
+        "part1": 
+        {
+          "name": "Деталь4",
+          "code": "573121"
+        },
+        "part2": 
+        {
+          "name": "Деталь8",
+          "code": "735012"
+        },
+        "part3": 
+        {
+          "name": "Деталь10",
+          "code": "123090"
+        }
+      }
+    }
+  ]
+}
+
 
 
 
